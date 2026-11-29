@@ -1308,7 +1308,6 @@
         </section>
 
         <div class="letter-signature msg-anim">
-          <h3>With warm love &amp; appreciation,</h3><br>
           <p>- Bongzkiee</p>
         </div>
 
@@ -1433,7 +1432,7 @@
 
     function applyRecipientPersonalization(profile) {
       giftSubtitle.textContent = profile.giftSubtitle;
-      recipientPill.textContent = `For ${profile.displayName} ♡`;
+      recipientPill.textContent = ` Specially for ${profile.displayName} ♡`;
       personalCalloutLabel.textContent = profile.calloutLabel;
       personalCalloutText.textContent = profile.calloutText;
     }
@@ -1716,7 +1715,7 @@
 
       ctx.fillStyle = "#7d61a8";
       ctx.font = "italic 26px Georgia, serif";
-      ctx.fillText(`For ${recipientName} ♡`, width / 2, 275);
+      ctx.fillText(`Specially for ${recipientName} ♡`, width / 2, 275);
 
       ctx.strokeStyle = "#f0dce5";
       ctx.lineWidth = 2;
