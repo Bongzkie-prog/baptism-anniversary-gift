@@ -1,4 +1,3 @@
-// Step 1: Allowed Names & Special Keepsake Note (shown on downloaded PNG only)
 const RECIPIENT_PROFILES = {
     "francis": {
         password: "green",
@@ -26,7 +25,7 @@ const RECIPIENT_PROFILES = {
     }
 };
 
-// Step 2: Accepted Callsign Answer
+// Step 2: Accepted Callsign Answers
 const ACCEPTED_CALLSIGNS = [
     "limang uttot",
     "limang utot",
@@ -285,6 +284,7 @@ function revealLetterAnimations() {
     });
 }
 
+// STEP 1 HANDLER: Validate Name & Individual Password
 nameForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -311,6 +311,7 @@ nameForm.addEventListener("submit", (event) => {
     }
 });
 
+// STEP 2 HANDLER: Validate Callsign
 callsignForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
@@ -563,9 +564,9 @@ saveKeepsakeBtn.addEventListener("click", () => {
 
     ctx.fillStyle = isNight ? "#e6d7e3" : "#795d6a";
     ctx.font = "22px Arial, sans-serif";
-    let nextY = drawWrappedText(noteText, width / 2, 390, 640, 38);
+    let nextY = drawWrappedText(noteText, width / 2, 390, 640, 35);
 
-    nextY += 65;
+    nextY += 50;
     ctx.fillStyle = isNight ? "#cbb9d4" : "#806b75";
     ctx.font = "italic 21px Georgia, serif";
     nextY = drawWrappedText(
@@ -573,18 +574,19 @@ saveKeepsakeBtn.addEventListener("click", () => {
         width / 2,
         nextY,
         620,
-        34
+        32
     );
 
+    const signOffY = Math.max(nextY + 60, 840);
     ctx.fillStyle = isNight ? "#f6e8f0" : "#3a2d32";
     ctx.font = "italic 28px Georgia, serif";
-    ctx.fillText("With warm love & appreciation,", width / 2, 855);
+    ctx.fillText("With warm love & appreciation,", width / 2, signOffY);
     ctx.font = "bold 26px Georgia, serif";
-    ctx.fillText("- Arjay", width / 2, 900);
+    ctx.fillText("- Arjay", width / 2, signOffY + 45);
 
     ctx.fillStyle = isNight ? "#d7c3f8" : "#a992d0";
     ctx.font = "22px Georgia, serif";
-    ctx.fillText("✿  7 Years of faith  ✿", width / 2, 990);
+    ctx.fillText("✿  7 Years of faith  ✿", width / 2, signOffY + 125);
 
     const link = document.createElement("a");
     const safeName = recipientName.toLowerCase().replace(/\s+/g, "-");
