@@ -582,7 +582,7 @@ saveKeepsakeBtn.addEventListener("click", () => {
     ctx.font = "italic 28px Georgia, serif";
     ctx.fillText("With warm love & appreciation,", width / 2, signOffY);
     ctx.font = "bold 26px Georgia, serif";
-    ctx.fillText("- Arjay", width / 2, signOffY + 45);
+    ctx.fillText("- Bongkzkiee", width / 2, signOffY + 45);
 
     ctx.fillStyle = isNight ? "#d7c3f8" : "#a992d0";
     ctx.font = "22px Georgia, serif";
