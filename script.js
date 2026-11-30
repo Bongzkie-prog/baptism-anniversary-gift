@@ -1,6 +1,6 @@
 const RECIPIENT_PROFILES = {
     "francis": {
-        password: "green",
+        password: "143849",
         displayName: "Francis",
         giftSubtitle: "Francis, another meaningful year of faithful service to celebrate.",
         keepsakeNote: "Thank you for all your sacrifices and for your willingness to devote your time and energy to volunteering at LDC. I'm genuinely happy and proud to see the privileges of service you've been entrusted with and the way you continue to use them in serving Jehovah."
